@@ -10,8 +10,11 @@ let service=null, auth=null, db=null, verifier=null, sdk=null, syncTimer=null;
 
 function status(text,cls){const el=$('fbStatus');if(el){el.textContent=text;el.className='msg '+(cls||'');}}
 function storedConfig(){
+  // Built-in production config wins so an old browser-saved setup cannot
+  // keep the live product in a stale not-connected state.
+  if(window.BANK_FIREBASE_CONFIG)return window.BANK_FIREBASE_CONFIG;
   try{const raw=localStorage.getItem(CONFIG_KEY);if(raw)return JSON.parse(raw);}catch(e){}
-  return window.BANK_FIREBASE_CONFIG||null;
+  return null;
 }
 function workspaceSnapshot(){
   const w=window.BankWorkspace||{};

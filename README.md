@@ -22,32 +22,22 @@ Implemented in `firebase.js` + `firebase-core.js`:
   faked.
 - Security rules: `firestore.rules` (per-user only, everything else closed).
 
-### One-time activation (project owner, in Firebase Console)
+### Activation status
 
-No suitable Bank AI Firebase project/config was available in the workspace
-(existing configs belong to CampusRAG/KaizenQ, with their own authorised
-domains and rules, so they were not reused). To activate live OTP:
+Firebase project `shaivika-bank-ai-os` is connected in
+`firebase-config.js`. Phone authentication is enabled,
+`shaivika-bank-ai-os.vercel.app` is an authorized domain, Firestore is in
+`asia-south1`, and the per-user rules in `firestore.rules` are published.
+The project is on the Spark plan with no billing; the current SMS quota is
+10 messages/day, so OTP testing should be sparing.
 
-1. Firebase Console → create/select the Bank AI project.
-2. Authentication → Sign-in method → **Phone → Enable**.
-   Note: Firebase phone auth may require the Blaze plan / SMS quota in
-   some regions — check quota before promising OTP volume. Do not enable
-   billing without Manoj's explicit approval.
-3. Authentication → Settings → Authorized domains → add
-   `shaivika-bank-ai-os.vercel.app`.
-4. Firestore Database → Create database (`asia-south1` recommended).
-5. Firestore → Rules → paste `firestore.rules` → Publish.
-6. Project settings → Your apps → Web app → copy the web config JSON into
-   the product's Firebase setup box (saved in that browser), or set
-   `window.BANK_FIREBASE_CONFIG` in `firebase-config.js` and redeploy.
-   Never paste a service-account/private key into the app or chat.
-7. Test on phone: Send OTP → enter SMS code in product → Save to
-   Firestore → reload → Load from Firestore.
+Phone test: open the live site, enter the mobile number, tap **Send OTP**,
+enter the SMS code in the product, tap **Verify OTP & sign in**, then
+**Save to Firestore**, reload, and **Load from Firestore**. Never share an
+OTP in chat or paste a service-account/private key into the app.
 
 Honest limits: fictional sample bank, no bank client yet, no core-banking
-connection, no real customer data, OCR not yet implemented. Until step 6 is
-done, the live site clearly shows “Firebase not connected yet” and runs in
-local browser mode.
+connection, no real customer data, OCR not yet implemented.
 
 Tests: `node tests/test.mjs` (18 tests) and
 `node tests/firebase.test.mjs` (8 mock OTP/Firestore tests).
