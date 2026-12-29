@@ -1,0 +1,34 @@
+rules_version = '2';
+
+// Shaivika Bank AI OS — per-user workspace only.
+// A signed-in phone-OTP user can read/write ONLY their own workspace.
+// No public access, no cross-user access, no client-side admin bypass.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedInAs(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validWorkspace() {
+      let d = request.resource.data;
+      return d.version == 1
+        && d.documents is list && d.documents.size() <= 50
+        && d.questions is list && d.questions.size() <= 100
+        && d.audit is list && d.audit.size() <= 100
+        && d.analytics is map
+        && d.updatedAt is string;
+    }
+
+    match /users/{uid}/bankWorkspace/{docId} {
+      allow read: if signedInAs(uid);
+      allow create, update: if signedInAs(uid) && validWorkspace();
+      allow delete: if signedInAs(uid);
+    }
+
+    // Everything else is closed by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

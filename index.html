@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank AI Operating System — Shaivika IT Technologies</title>
+<meta name="description" content="Answers branch staff questions only from your bank circulars, with the exact source line. Pilot by Shaivika IT Technologies.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8L19 7.5v14H6z"/><path d="M13.5 2.5v5.5H19"/><path d="M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 4.5 5.5v6c0 4.8 3.2 8 7.5 9.7 4.3-1.7 7.5-4.9 7.5-9.7v-6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.8 20h18.4z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.4" r="0.4" fill="currentColor"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l-1 1V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.5h16.5"/><path d="M7 20.5v-6M12 20.5V6M17 20.5v-9"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.8" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 8.5 12 3.5l5 5"/><path d="M4 16.5v3.5h16v-3.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></symbol>
+</svg>
+
+<div class="shell">
+
+  <aside class="sidebar" aria-label="Bank AI modules">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Shaivika Groups logo" class="logo">
+      <div class="brand-text">
+        <div class="brand-name">Shaivika IT Technologies</div>
+        <div class="brand-sub">Bank AI Operating System</div>
+      </div>
+    </div>
+    <p class="nav-label">Modules</p>
+    <nav class="side-nav">
+      <a href="#overview" class="nav-link is-active"><svg class="ic"><use href="#i-home"/></svg>Overview</a>
+      <a href="#firebaseCard" class="nav-link"><svg class="ic"><use href="#i-lock"/></svg>Phone OTP Login</a>
+      <a href="#documents" class="nav-link"><svg class="ic"><use href="#i-doc"/></svg>Documents &amp; Ask</a>
+      <a href="#kyc" class="nav-link"><svg class="ic"><use href="#i-shield"/></svg>KYC &amp; Loan</a>
+      <a href="#fraud" class="nav-link"><svg class="ic"><use href="#i-alert"/></svg>Fraud &amp; Support</a>
+      <a href="#copilot" class="nav-link"><svg class="ic"><use href="#i-compass"/></svg>Copilot &amp; Compliance</a>
+      <a href="#adminCard" class="nav-link"><svg class="ic"><use href="#i-chart"/></svg>Admin &amp; Security</a>
+    </nav>
+    <div class="side-note">
+      <strong>Flagship pilot</strong>
+      <span>No real customer data. Sample bank is fictional; no bank is a client yet.</span>
+    </div>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div class="top-brand">
+        <img src="assets/logo.png" alt="Shaivika Groups logo" class="logo logo-sm">
+        <div>
+          <div class="top-title">Bank AI Operating System</div>
+          <div class="top-sub">Shaivika IT Technologies · Flagship Pilot</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <label class="role-label">Role
+          <select id="role" aria-label="Demo role">
+            <option value="staff">Branch Staff</option>
+            <option value="admin">Admin</option>
+          </select>
+        </label>
+        <button id="themeBtn" class="btn ghost" type="button">Dark</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="overview">
+        <p class="eyebrow">Document AI · KYC · Fraud Signals · Branch Copilot</p>
+        <h1>Ask your circular. Get the exact source line.</h1>
+        <p class="hero-text">Upload a bank circular, KYC note or loan document. Staff ask in plain words.
+           The assistant answers <strong>only from the document</strong>, shows the source line and page,
+           flags conflicts between old and new circulars, and honestly says
+           <strong>“Not mentioned”</strong> instead of guessing a fee or a date.</p>
+        <div class="badges">
+          <span class="badge">No real customer data in this pilot</span>
+          <span class="badge">Firebase phone OTP + Firestore</span>
+          <span class="badge">Local fallback if offline</span>
+          <span class="badge">Scanned files: honest refusal, no guessing</span>
+        </div>
+        <div class="hero-actions">
+          <button id="loadSample" class="btn gold" type="button">Load sample bank circulars</button>
+          <a class="btn glass" href="#ask">Ask a question</a>
+        </div>
+      </section>
+
+      <section class="module-strip" aria-label="All modules">
+        <a class="module-tile" href="#documents"><svg class="ic"><use href="#i-doc"/></svg><strong>Document AI / RAG</strong><span>Source-line proof</span></a>
+        <a class="module-tile" href="#kyc"><svg class="ic"><use href="#i-shield"/></svg><strong>KYC Checker</strong><span>Missing documents</span></a>
+        <a class="module-tile" href="#kyc"><svg class="ic"><use href="#i-chart"/></svg><strong>Loan Explainer</strong><span>EMI &amp; FOIR burden</span></a>
+        <a class="module-tile" href="#fraud"><svg class="ic"><use href="#i-alert"/></svg><strong>Fraud Signals</strong><span>Explainable risk score</span></a>
+        <a class="module-tile" href="#copilot"><svg class="ic"><use href="#i-compass"/></svg><strong>Branch Copilot</strong><span>Next-best actions</span></a>
+        <a class="module-tile" href="#fraud"><svg class="ic"><use href="#i-chat"/></svg><strong>Customer Support</strong><span>Voice: English / Telugu / Hindi</span></a>
+      </section>
+
+      <section class="card login-card" id="firebaseCard">
+        <div class="card-head">
+          <span class="card-icon"><svg class="ic"><use href="#i-lock"/></svg></span>
+          <div>
+            <h2>Login with phone OTP · Firebase database</h2>
+            <p class="muted">Sign in with your mobile number. After OTP login, your documents, questions, audit log and analytics save to <strong>your own Firestore workspace</strong>. OTP is entered only here — never share OTP in chat or with anyone.</p>
+          </div>
+        </div>
+        <p id="fbStatus" class="msg" role="status">Checking Firebase…</p>
+        <div id="fbSignedOut">
+          <div class="otp-grid">
+            <label class="field"><span>Mobile number</span>
+              <input id="fbPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Example 9876543210">
+            </label>
+            <button id="fbSendOtp" class="btn primary" type="button">Send OTP</button>
+            <label class="field"><span>OTP from SMS</span>
+              <input id="fbOtp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit OTP">
+            </label>
+            <button id="fbVerifyOtp" class="btn primary" type="button">Verify OTP &amp; sign in</button>
+          </div>
+          <div id="fbRecaptcha"></div>
+        </div>
+        <div id="fbSignedIn" hidden>
+          <p id="fbUser" class="ans"></p>
+          <div class="btn-row">
+            <button id="fbSaveCloud" class="btn primary" type="button">Save to Firestore</button>
+            <button id="fbLoadCloud" class="btn ghost" type="button">Load from Firestore</button>
+            <button id="fbSignOut" class="btn ghost" type="button">Sign out</button>
+          </div>
+        </div>
+        <div id="fbSetup" hidden>
+          <h3>One-time Firebase setup (project owner)</h3>
+          <ol class="plain">
+            <li>Firebase Console → create/select the <strong>Bank AI</strong> project.</li>
+            <li>Authentication → Sign-in method → <strong>Phone → Enable</strong>.</li>
+            <li>Authentication → Settings → Authorized domains → add <strong>shaivika-bank-ai-os.vercel.app</strong>.</li>
+            <li>Firestore Database → Create database (asia-south1 recommended).</li>
+            <li>Firestore → Rules → paste the included <strong>firestore.rules</strong> → Publish.</li>
+            <li>Project settings → Your apps → Web app → copy web config JSON and paste below. Never paste a service-account/private key.</li>
+          </ol>
+          <textarea id="fbConfigText" rows="4" placeholder='{"apiKey":"…","authDomain":"…","projectId":"…","storageBucket":"…","messagingSenderId":"…","appId":"…"}'></textarea>
+          <button id="fbSaveConfig" class="btn primary" type="button">Save Firebase config &amp; connect</button>
+        </div>
+      </section>
+
+      <section class="grid" id="documents">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-upload"/></svg></span>
+            <div><h2>1. Load documents</h2><p class="muted">Circulars, KYC notes, loan documents.</p></div>
+          </div>
+          <label class="drop" id="drop">
+            <input type="file" id="file" accept=".pdf,.txt,image/*" multiple hidden>
+            <svg class="ic ic-lg"><use href="#i-upload"/></svg>
+            <span>Tap to upload text PDF / .txt<br><small>Photos &amp; scanned PDFs are detected and honestly refused (no OCR yet)</small></span>
+          </label>
+          <label class="field"><span>Document name</span>
+            <input id="docName" type="text" placeholder="Document name (for pasted text)" aria-label="Document name">
+          </label>
+          <label class="field"><span>Paste circular text</span>
+            <textarea id="paste" rows="6" placeholder="…or paste circular text here. Use [Page 2] markers for page numbers. Keep table rows like: Gold Loan | Rs 750 | Rs 5 lakh"></textarea>
+          </label>
+          <button id="addPaste" class="btn primary" type="button">Add pasted document</button>
+          <p id="docMsg" class="msg" role="status"></p>
+          <h3>Loaded documents</h3>
+          <ul id="docList" class="doc-list"><li class="muted">None yet — load the sample to try instantly.</li></ul>
+          <div id="keyFacts"></div>
+        </div>
+
+        <div class="card ask-card" id="ask">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-spark"/></svg></span>
+            <div><h2>2. Ask</h2><p class="muted">Plain words. Answer only from your documents.</p></div>
+          </div>
+          <div id="sampleQs" class="chips"></div>
+          <label class="field"><span>Your question</span>
+            <textarea id="question" rows="3" placeholder="Example: What is the gold loan processing fee?"></textarea>
+          </label>
+          <button id="askBtn" class="btn primary big" type="button">Ask assistant</button>
+          <div id="answer" class="answer" aria-live="polite">
+            <p class="muted">Answer will appear here with its source line, page and confidence.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid" id="kyc">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+            <div><h2>KYC / loan document checker</h2><p class="muted">Tick documents received; see what is missing.</p></div>
+          </div>
+          <label class="field"><span>Product</span>
+            <select id="kycProduct" class="full-select">
+              <option value="savings">Savings account</option><option value="gold_loan">Gold loan</option>
+              <option value="home_loan">Home loan</option><option value="business_loan">Business loan</option>
+            </select>
+          </label>
+          <div id="kycBoxes" class="check-list"></div>
+          <button id="kycBtn" class="btn primary" type="button">Check documents</button>
+          <div id="kycOut" class="answer"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-chart"/></svg></span>
+            <div><h2>Loan eligibility explainer</h2><p class="muted">EMI and burden, explained — not a sanction.</p></div>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span>Monthly income (₹)</span><input id="lnIncome" type="number" placeholder="Monthly income (₹)" value="60000"></label>
+            <label class="field"><span>Existing EMI (₹)</span><input id="lnEmi" type="number" placeholder="Existing EMI (₹)" value="5000"></label>
+            <label class="field"><span>Loan amount (₹)</span><input id="lnAmount" type="number" placeholder="Loan amount (₹)" value="500000"></label>
+            <label class="field"><span>Interest rate % / year</span><input id="lnRate" type="number" step="0.1" placeholder="Interest rate % per year" value="9.5"></label>
+            <label class="field"><span>Years</span><input id="lnYears" type="number" placeholder="Years" value="5"></label>
+          </div>
+          <button id="loanBtn" class="btn primary" type="button">Calculate EMI / burden</button>
+          <div id="loanOut" class="answer"></div>
+        </div>
+      </section>
+
+      <section class="grid" id="fraud">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon warn-icon"><svg class="ic"><use href="#i-alert"/></svg></span>
+            <div><h2>Fraud / risk signals (demo)</h2><p class="muted">Explainable score with action guidance.</p></div>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span>Transaction amount (₹)</span><input id="frAmount" type="number" placeholder="Transaction amount (₹)" value="150000"></label>
+            <label class="field"><span>Failed attempts</span><input id="frAttempts" type="number" placeholder="Failed attempts" value="0"></label>
+          </div>
+          <div class="check-list">
+            <label><input type="checkbox" id="frNew" checked> New beneficiary</label>
+            <label><input type="checkbox" id="frOdd"> Unusual hour</label>
+            <label><input type="checkbox" id="frDevice"> Device changed</label>
+            <label><input type="checkbox" id="frOtp"> OTP shared / remote-access suspected</label>
+          </div>
+          <button id="fraudBtn" class="btn primary" type="button">Score risk</button>
+          <div id="fraudOut" class="answer"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-chat"/></svg></span>
+            <div><h2>Customer support + voice</h2><p class="muted">Type or speak — English, Telugu or Hindi.</p></div>
+          </div>
+          <div class="chips">
+            <button class="chip sup" type="button">I lost my card</button>
+            <button class="chip sup" type="button">Someone is asking my OTP</button>
+            <button class="chip sup" type="button">What documents for KYC?</button>
+          </div>
+          <label class="field"><span>Customer question</span>
+            <textarea id="supQ" rows="2" placeholder="Customer question…"></textarea>
+          </label>
+          <div class="btn-row">
+            <button id="supBtn" class="btn primary" type="button">Answer</button>
+            <button id="voiceBtn" class="btn ghost" type="button"><svg class="ic ic-sm"><use href="#i-mic"/></svg> Voice question</button>
+            <select id="voiceLang" aria-label="Voice language"><option value="en-IN">English (India)</option><option value="te-IN">Telugu</option><option value="hi-IN">Hindi</option></select>
+          </div>
+          <div id="supOut" class="answer"></div>
+        </div>
+      </section>
+
+      <section class="grid" id="copilot">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-compass"/></svg></span>
+            <div><h2>Branch copilot</h2><p class="muted">Next-best actions from documents, KYC and risk.</p></div>
+          </div>
+          <button id="copilotBtn" class="btn primary" type="button">Get next-best actions</button>
+          <div id="copilotOut" class="answer"></div>
+          <h3>Analytics (this browser)</h3>
+          <button id="analyticsBtn" class="btn ghost" type="button">Refresh analytics</button>
+          <div id="analyticsOut" class="answer"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+            <div><h2>Compliance &amp; production gates</h2><p class="muted">What must pass before real bank use.</p></div>
+          </div>
+          <ul id="compliance" class="plain"></ul>
+          <h3>Admin controls</h3>
+          <div class="check-list">
+            <label><input type="checkbox" id="admVoice" checked> Voice enabled</label>
+            <label><input type="checkbox" id="admSample" checked> Sample demo enabled</label>
+          </div>
+          <p class="muted">Admin role (top) unlocks audit log. Production adds bank login, roles, hosting and VAPT gates above.</p>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card" id="adminCard">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-chart"/></svg></span>
+            <div><h2>Admin — audit log</h2><p class="muted">This browser only in the pilot.</p></div>
+          </div>
+          <p class="muted" id="adminHint">Switch role to Admin to see the audit log. Staff role cannot view it.</p>
+          <div id="auditWrap" hidden>
+            <ul id="audit" class="audit"></ul>
+            <button id="clearAudit" class="btn ghost" type="button">Clear audit log</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><svg class="ic"><use href="#i-lock"/></svg></span>
+            <div><h2>Security &amp; privacy — pilot rules</h2><p class="muted">Honest limits, stated clearly.</p></div>
+          </div>
+          <ul class="plain">
+            <li><strong>No real customer data</strong> in this pilot. Use circulars and policy documents only.</li>
+            <li>Without OTP login, documents stay <strong>in this browser</strong>. After OTP login, workspace saves to your per-user Firestore space (rules in <strong>firestore.rules</strong>).</li>
+            <li>Every answer carries its source line — staff verify amount/date in the row before quoting.</li>
+            <li>Conflicts between circulars are flagged; the most recent dated circular is followed.</li>
+            <li>Scanned/photo documents are refused honestly until OCR is added and tested.</li>
+            <li>Production version (after pilot approval): bank-controlled hosting, login + roles, encrypted storage, VAPT, audit export.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <img src="assets/logo.png" alt="Shaivika Groups logo" class="logo logo-sm">
+        <p>Prepared by Shaivika IT Technologies | Shaivika Groups · Pilot demo — the sample bank is fictional; no bank is a client yet.</p>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<nav class="bottom-nav" aria-label="Bank AI modules">
+  <a href="#overview" class="bn-link is-active"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="#firebaseCard" class="bn-link"><svg class="ic"><use href="#i-lock"/></svg><span>OTP Login</span></a>
+  <a href="#documents" class="bn-link"><svg class="ic"><use href="#i-doc"/></svg><span>Ask</span></a>
+  <a href="#kyc" class="bn-link"><svg class="ic"><use href="#i-shield"/></svg><span>KYC</span></a>
+  <a href="#fraud" class="bn-link"><svg class="ic"><use href="#i-alert"/></svg><span>Fraud</span></a>
+</nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="logic.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+<script src="modules.js"></script>
+<script src="app2.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-core.js"></script>
+<script src="firebase.js"></script>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav-link,.bn-link'));
+  function mark(){
+    var hash=location.hash||'#overview';
+    links.forEach(function(a){a.classList.toggle('is-active',a.getAttribute('href')===hash);});
+  }
+  window.addEventListener('hashchange',mark); mark();
+})();
+</script>
+</body>
+</html>

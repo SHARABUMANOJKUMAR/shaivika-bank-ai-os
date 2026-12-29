@@ -1,0 +1,45 @@
+BANK AI OPERATING SYSTEM — PILOT PROPOSAL (ONE PAGE)
+Prepared by Shaivika IT Technologies | Shaivika Groups
+For: Cooperative banks / NBFCs / small finance institutions (pilot discussion)
+
+WHAT IT IS
+One branch-staff platform: Document AI that answers only from your circulars
+with the exact source line and page; KYC/loan document checker; circular
+conflict & freshness flagging (old vs new fee); fraud/risk signal demo;
+customer-support assistant with voice (English/Telugu/Hindi); branch copilot;
+compliance audit trail; analytics dashboard; admin controls.
+
+WHY IT HELPS
+- Staff quote the correct, latest fee/date — with proof on screen.
+- "Not mentioned" honesty: no invented fees, rates or deadlines.
+- Conflicts between circulars are flagged, never hidden.
+- Scanned/photo documents are refused honestly until OCR is tested.
+
+HONEST STATUS
+- This is a working pilot product. No bank is a client yet, and we do not
+  claim any SBI or other bank deployment.
+- Pilot uses circulars/policy documents only — NO real customer data.
+- Documents are processed in the browser in this pilot; no core-banking
+  connection.
+
+PILOT PLAN (4 WEEKS, FREE)
+Week 1: Load your circulars (text PDFs), staff training (1 hour).
+Week 2-3: Branch use, collect wrong/missing-answer feedback daily.
+Week 4: Report — questions answered, conflicts caught, time saved.
+
+PRICING AFTER PILOT (SUGGESTED, TO CONFIRM)
+- Pilot: Free.
+- After successful pilot: from Rs 4,999/month per branch (indicative),
+  final price by branches/users/hosting. No charge without written approval.
+
+SECURITY CHECKLIST BEFORE PRODUCTION
+[ ] Bank-controlled hosting, login + role access
+[ ] Encryption in transit/at rest, backups, audit export
+[ ] VAPT security audit; ISO 27001 / SOC 2 readiness plan
+[ ] OCR for scanned documents, tested on your formats
+[ ] Data-retention and customer-data policy signed by both sides
+[ ] Core-banking integration only through bank-approved APIs
+
+NEXT STEP
+A 30-minute demo with your own circular. We load it live and answer staff
+questions with source proof. No commitment, no customer data needed.
